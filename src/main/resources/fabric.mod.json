@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "vexclient",
+  "version": "${version}",
+  "name": "VEX Client",
+  "description": "VEX Client - a clean radial client menu with an animated flossing player. Press Right Shift to open.",
+  "authors": ["VEX"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.vexclient.VexClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
